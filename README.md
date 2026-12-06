@@ -2,7 +2,7 @@
 
 ## About Me
 
-I'm Bright Daniel Uto, a FullStack-Software Engineer/Solutions Architect with a passion for creating accessible and innovative solutions and sharing knowledge. I founded [SkillsLab](https://www.skillslab.crystaledtech.com) because of my passion for leveraging innovative technologies to improve knowledge sharing, Skill development, and accessibile/inclusive Education. I also have experience in AI Research and Engineering.
+I'm Bright Daniel Uto, a FullStack-Software Engineer/Solutions Architect with a passion for creating accessible and innovative solutions and sharing knowledge. I founded [SkillsLab](https://skillslab.crystaledtech.com) because of my passion for leveraging innovative technologies to improve knowledge sharing, Skill development, and accessibile/inclusive Education. I also have experience in AI Research and Engineering.
 
 
 - 🔭 I’m currently working on Web2 and Web3 projects
